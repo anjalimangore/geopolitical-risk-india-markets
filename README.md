@@ -7,7 +7,19 @@ M.Sc. Applied Statistics and Informatics project (R)
 - Test whether geopolitical risk (GPR, acts, threats) enters the conditional variance of five indices.
 - Measure abnormal returns around four geopolitical events (Uri, Pulwama, Russia–Ukraine, Pahalgam).
 - Study volatility linkages between NIFTY 50, IT, Energy, Bank and Defence.
+## Key findings (NIFTY 50 and four sector indices, 2014–2025)
 
+| Question | Result |
+|---|---|
+| Does daily geopolitical risk (GPR) explain volatility? | No. None of the 15 GARCH-X coefficients is significant after Holm or FDR correction. Bank looked significant before correction (raw p = 0.010–0.041) but not after, and its model failed the residual checks. |
+| Which volatility model fits best? | MA(1)-EGARCH(1,1) with skewed Student-t errors has the lowest AIC and BIC. It captures persistence and the leverage effect, but its residuals still show some remaining dependence. |
+| Do specific events move markets? | Only 1 of 19 event–index results survives multiple-testing correction (Pahalgam, NIFTY 50, CAR +9.04%). About 7.8 points came before the attack, so it reflects the rally after the US tariff pause, not an attack effect. |
+| Is volatility connected across indices? | Yes. The total spillover index is 48% (Cholesky) to 56% (generalised). NIFTY 50 and Energy are net transmitters; Defence is the largest net receiver. |
+
+**Methodological notes**
+- Cholesky spillover directions change with variable ordering (NIFTY 50 net spillover ranges from −91 to +189 across 120 orderings), so directions are taken from the generalised FEVD.
+- The VAR residuals keep serial correlation and ARCH effects, so spillover results are descriptive.
+- Absence of significance is not proof of no effect.
 ## Structure
 ```
 ├── run_all.R                 runs everything in order
