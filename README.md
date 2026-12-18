@@ -25,7 +25,7 @@ M.Sc. Applied Statistics and Informatics project (R)
 |---|---|---|---|
 | `data/raw/nifty50/`, `nifty_it/`, `nifty_energy/`, `nifty_bank/`, `nifty_defence/` | index history CSVs | `Date` (day-month-year), `Close` | NSE Indices |
 | `data/raw/india_vix/` | VIX history CSVs | `Date`, `Close` | NSE |
-| `data/raw/global/Global_Data.xlsx` | sheet `master`; first two data rows are extra headers | `Price` (Excel date serial), `sp500_close`, `crude_oil_close`, `gold_close`, `usd_inr_close` | state your provider here |
+| `data/raw/global/Global_Data.xlsx` | sheet `master`; first two data rows are extra headers | `Price` (Excel date serial), `sp500_close`, `crude_oil_close`, `gold_close`, `usd_inr_close` | Yahoo Finance |
 | `data/raw/gpr/data_gpr_daily_recent.xls` | sheet `Sheet1` | `date`, `GPRD`, `GPRD_ACT`, `GPRD_THREAT`, `GPRD_MA7`, `GPRD_MA30` | Caldara & Iacoviello GPR index |
 
 Study period: 2014–2025 (Defence from 2018).
