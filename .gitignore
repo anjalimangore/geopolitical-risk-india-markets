@@ -1,0 +1,15 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+*.Rproj
+data/raw/**
+data/processed/**
+!data/raw/**/
+!data/**/.gitkeep
+results/**
+!results/**/
+!results/**/.gitkeep
+renv/library/
+renv/staging/
